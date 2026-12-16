@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+    <!-- Font modern: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="todo-header">
+            <h1><span class="bracket">＜</span> To-Do List <span class="bracket">＞</span></h1>
+            <p class="subtitle">Catat tugasmu, dan tandai jika sudah selesai.</p>
+        </header>
+
+        <!-- Form Input -->
+        <div class="input-container">
+            <input type="text" id="input-tugas" placeholder="write anything and hit enter to add">
+            <button id="btn-tambah" class="add-btn">tambah</button>
+        </div>
+        <!-- Pesan Error Validasi -->
+        <p id="pesan-error" class="error-message"></p>
+
+        <!-- Info Bar: Daftar Tugas di kiri & Counter di kanan -->
+        <div class="list-info-bar">
+            <span class="list-title-label">Daftar Tugas</span>
+            <span id="task-counter" class="task-counter">0 / 0 Selesai</span>
+        </div>
+
+        <!-- Daftar Todo (menggunakan <ul> dengan id="daftar") -->
+        <ul id="daftar" class="todo-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
